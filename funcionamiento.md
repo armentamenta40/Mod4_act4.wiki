@@ -1,0 +1,1 @@
+programa que genera una pequeña interfaz donde en 3 barras de texto le añadimos nombre , frase y veces que se repita y al precionar el boton se genera un archivo .txt con el nombre y la frase repetida y checa cuantas vocales y consonantes tenemos
